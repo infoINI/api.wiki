@@ -1,4 +1,9 @@
+Mitentwickeln:
 
+* Kontakt aufnehmen
+* Neues Issue aufmachen/sich im issue als zuständig eintragen
+* Issue bearbeiten
+* Pull Request stellen
 
 Anforderungen:
 
