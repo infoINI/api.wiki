@@ -69,12 +69,11 @@ Hinzufügen:
 
 Verwalten:
 
-* einloggen per ssh, dateien per sshfs o.ä.
-* jpgs zu pdf zusammenfügen
- * dafür wird tool zur verfügung gestellt
+* Seafile Repos
+  * Archiv
+  * Uploads
 * Nach sichtung Lernhilfe in Ordnerstruktur einsortieren
-* Indexer Script mit Datei als Parameter ausführen (optional, da über
-  cron nach änderungen gesucht wird)
+* Indexer per REST call Ausführen, bzw läuft in regelmäßigen Interval
 
 
 Indexierung:
